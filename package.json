@@ -4,7 +4,7 @@
   "description": "Offline codebase scanner for the March 31, 2027 Lemon Squeezy shutdown. Audits SDK calls, REST routes, X-Signature webhooks, license keys, and Polar.sh vs Stripe Managed Payments breaking gaps.",
   "license": "MIT",
   "type": "module",
-  "homepage": "https://antigravity-comp.github.io/ls-sunset-audit/",
+  "homepage": "https://migrate.d2cnext.com/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Antigravity-Comp/ls-sunset-audit.git"

@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
-[![Live Analyzer](https://img.shields.io/badge/Web_Tool-Webhook_Compatibility_Checker-amber.svg)](https://antigravity-comp.github.io/ls-sunset-audit/#analyzer)
+[![Live Analyzer](https://img.shields.io/badge/Web_Tool-Webhook_Compatibility_Checker-amber.svg)](https://migrate.d2cnext.com/#analyzer)
 
 Lemon Squeezy closed new merchant sign-ups on **November 16, 2026** and permanently shuts down payment processing and subscription renewals on **March 31, 2027**. `ls-sunset-audit` scans your local repository in under a second — **with zero network calls and strict `.env` secret redaction** — to inventory every SDK call, REST endpoint, `X-Signature` webhook check, license-key dependency, and breaking gap between **Polar.sh** and **Stripe Managed Payments**.
 
@@ -23,7 +23,7 @@ npx github:Antigravity-Comp/ls-sunset-audit ./your-app --markdown LS_MIGRATION_R
 npx github:Antigravity-Comp/ls-sunset-audit ./your-app --json
 ```
 
-Prefer testing a single webhook route in your browser? Try the **[100% Client-Side Webhook Compatibility Checker & Engineering Guide](https://antigravity-comp.github.io/ls-sunset-audit/)**.
+Prefer testing a single webhook route in your browser? Try the **[100% Client-Side Webhook Compatibility Checker & Engineering Guide](https://migrate.d2cnext.com/)**.
 
 ---
 
@@ -40,8 +40,8 @@ Prefer testing a single webhook route in your browser? Try the **[100% Client-Si
 
 ## Skip the Billing Rewrite
 
-- **[Zero-Rewrite Lemon Squeezy Migration Kit ($29 one-time)](https://antigravity-comp.github.io/ls-sunset-audit/#kit)** — Drop-in Polar.sh & Stripe -> Lemon Squeezy `X-Signature` webhook compatibility bridge (Next.js App Router, Express, Hono/Cloudflare Workers, Python FastAPI) + automated catalog & active license-key migrator CLI (`variant-map.json`).
-- **[2-Hour Done-For-You Migration PR Service ($149 flat)](https://antigravity-comp.github.io/ls-sunset-audit/#dfy)** — Don't want to touch production billing code? Get a tested Polar.sh or Stripe cutover PR opened on your repository within 2 hours.
+- **[Zero-Rewrite Lemon Squeezy Migration Kit ($29 one-time)](https://migrate.d2cnext.com/#kit)** — Drop-in Polar.sh & Stripe -> Lemon Squeezy `X-Signature` webhook compatibility bridge (Next.js App Router, Express, Hono/Cloudflare Workers, Python FastAPI) + automated catalog & active license-key migrator CLI (`variant-map.json`).
+- **[2-Hour Done-For-You Migration PR Service ($149 flat)](https://migrate.d2cnext.com/#dfy)** — Don't want to touch production billing code? Get a tested Polar.sh or Stripe cutover PR opened on your repository within 2 hours.
 
 ---
 
