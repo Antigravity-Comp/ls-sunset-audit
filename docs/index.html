@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lemon Squeezy March 31, 2027 Shutdown Migration Toolkit — Polar.sh &amp; Stripe Bridge</title>
+  <meta name="description" content="Audit your Lemon Squeezy codebase offline with npx ls-sunset-audit, check Polar.sh vs Stripe Managed Payments webhook & license-key compatibility, and migrate in minutes without rewriting billing logic." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="sunset-banner">
+    <strong>HARD SHUTDOWN DEADLINE: MARCH 31, 2027</strong> (<span id="days-remaining">96</span> days left) — Lemon Squeezy closed new signups Nov 16, 2026 &amp; stops all renewals March 31, 2027.
+  </div>
+
+  <div class="container">
+    <nav class="nav">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>ls-sunset</span>
+      </div>
+      <div class="nav-links">
+        <a href="#analyzer">Webhook Compatibility Tool</a>
+        <a href="#pricing">Migration Kit ($29) &amp; 2h PR ($149)</a>
+        <a href="#guide">Engineering Migration Guide</a>
+        <a href="https://github.com/Antigravity-Comp/ls-sunset-audit" id="github-repo-link">GitHub</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="pill">Open-Source CLI + Zero-Rewrite Webhook Compatibility Bridge</div>
+      <h1>Migrate off Lemon Squeezy before March 31 without rewriting your webhook handlers.</h1>
+      <p class="hero-sub">
+        Stripe Managed Payments drops native license keys and file delivery, and both Polar.sh &amp; Stripe break legacy
+        <code>X-Signature</code> + JSON:API <code>data.attributes</code> handlers. Audit your repo offline in 2 seconds, then drop in our compatibility bridge.
+      </p>
+
+      <div class="cli-box">
+        <span class="cli-prompt">$</span>
+        <span id="cli-command">npx github:Antigravity-Comp/ls-sunset-audit ./your-repo --markdown LS_MIGRATION_REPORT.md</span>
+        <button type="button" class="btn btn-copy" id="copy-cli-btn">Copy</button>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#analyzer" class="btn btn-secondary">Test Your Webhook Handler Below</a>
+        <a href="#pricing" class="btn btn-primary">Get Zero-Rewrite Kit ($29) or 2h PR ($149)</a>
+      </div>
+    </header>
+
+    <!-- Interactive Client-Side Compatibility Analyzer -->
+    <section id="analyzer">
+      <div class="section-header">
+        <h2>Interactive Webhook Handler Compatibility Checker</h2>
+        <p>Paste your existing Lemon Squeezy route (Next.js, Express, Python FastAPI, Go, Laravel, Ruby) to score Polar.sh vs. Stripe Managed Payments compatibility.</p>
+      </div>
+
+      <div class="analyzer-grid">
+        <div class="panel">
+          <div class="panel-toolbar">
+            <div class="preset-group">
+              <button type="button" class="preset-btn active" data-preset="nextjs">Next.js SaaS Handler</button>
+              <button type="button" class="preset-btn" data-preset="licensing">Desktop License Keys</button>
+              <button type="button" class="preset-btn" data-preset="fastapi">Python FastAPI</button>
+            </div>
+            <span class="privacy-tag">100% Client-Side • Zero Uploads</span>
+          </div>
+          <textarea id="code-input" spellcheck="false" aria-label="Paste your Lemon Squeezy webhook handler code"></textarea>
+        </div>
+
+        <div class="panel">
+          <div class="score-cards">
+            <div class="score-card">
+              <div class="score-label">Polar.sh Fit</div>
+              <div class="score-value text-green" id="polar-score">96%</div>
+            </div>
+            <div class="score-card">
+              <div class="score-label">Stripe MP Fit</div>
+              <div class="score-value text-amber" id="stripe-score">58%</div>
+            </div>
+            <div class="score-card">
+              <div class="score-label">Manual Rewrite</div>
+              <div class="score-value" id="rewrite-hours">~9h</div>
+            </div>
+          </div>
+
+          <div class="findings-list" id="findings-output"></div>
+
+          <div>
+            <strong style="font-size: 0.85rem; color: #cbd5e1;">Drop-In Zero-Rewrite Bridge Fix:</strong>
+            <pre class="snippet-box" id="bridge-preview"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section id="pricing">
+      <div class="section-header">
+        <h2>Ship Your Cutover Today — Self-Serve or Done-For-You</h2>
+        <p>Save 8–14 hours of brittle billing rewrites and eliminate the <code>subscription_migrated</code> customer lockout bug.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Tier 0: Free MIT CLI -->
+        <div class="price-card">
+          <div>
+            <div class="card-badge" style="background: rgba(56,189,248,0.14); color: #7dd3fc;">OPEN SOURCE (MIT)</div>
+            <h3 style="margin: 0;">ls-sunset-audit CLI</h3>
+            <div class="price-amount">$0 <span>forever</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Offline repository diagnostic scanner for JS/TS, Python, Go, PHP, and Ruby.</p>
+            <ul class="feature-list">
+              <li>Inventories every SDK call, <code>/v1/*</code> route, and <code>X-Signature</code> check</li>
+              <li>Flags license-key blockers &amp; <code>subscription_migrated</code> traps</li>
+              <li>Strict <code>.env</code> secret redaction &amp; zero network requests</li>
+              <li>Exports team-ready <code>LS_MIGRATION_REPORT.md</code></li>
+            </ul>
+          </div>
+          <a href="#analyzer" class="btn btn-secondary" id="free-cli-cta">Run npx ls-sunset-audit</a>
+        </div>
+
+        <!-- Tier 1: $29 Zero-Rewrite Migration Kit -->
+        <div class="price-card featured" id="kit">
+          <div>
+            <div class="card-badge" id="kit-badge">MOST POPULAR FOR DEVS</div>
+            <h3 style="margin: 0;" id="kit-name">Zero-Rewrite Migration Kit</h3>
+            <div class="price-amount">$<span id="kit-price">29</span> <span id="kit-billing">one-time</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Keep your existing Lemon Squeezy webhook &amp; DB code untouched while switching to Polar.sh or Stripe.</p>
+            <ul class="feature-list">
+              <li><strong>Zero-Rewrite Webhook Bridge</strong>: verifies Polar (<code>webhook-signature</code>) &amp; Stripe (<code>Stripe-Signature</code>) HMACs</li>
+              <li>Translates events into exact legacy LS JSON:API <code>meta</code> + <code>data.attributes</code> &amp; re-signs <code>X-Signature</code></li>
+              <li>Drop-in adapters: <strong>Next.js App Router, Express, Hono / Cloudflare Workers, Python FastAPI</strong></li>
+              <li><strong>Catalog &amp; License Migrator CLI</strong>: exports products, variants, discounts &amp; active keys to deterministic <code>variant-map.json</code></li>
+              <li>Automated <code>subscription_migrated</code> <code>status="expired"</code> revocation guard + full <code>node --test</code> suite</li>
+            </ul>
+          </div>
+          <div>
+            <a href="#configure-stripe-or-polar-link-29" class="btn btn-primary" style="width: 100%;" id="kit-cta">Get Instant Access — $29</a>
+            <div style="font-size: 0.76rem; color: var(--text-muted); text-align: center; margin-top: 0.55rem;" id="kit-note">
+              Instant <code>ls-migration-kit-v1.0.0.zip</code> download + lifetime updates
+            </div>
+          </div>
+        </div>
+
+        <!-- Tier 2: $149 Done-For-You 2h PR -->
+        <div class="price-card" id="dfy">
+          <div>
+            <div class="card-badge" style="background: rgba(168,85,247,0.16); color: #d8b4fe;" id="dfy-badge">ZERO BILLING CODE HEADACHES</div>
+            <h3 style="margin: 0;" id="dfy-name">2-Hour Done-For-You Migration PR</h3>
+            <div class="price-amount">$<span id="dfy-price">149</span> <span id="dfy-billing">flat fee</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Don't want to touch production billing code? Hand it off and review a clean, tested pull request.</p>
+            <ul class="feature-list">
+              <li>Full codebase audit + Polar.sh or Stripe catalog &amp; variant migration</li>
+              <li>Includes the complete <strong>$29 Zero-Rewrite Migration Kit</strong> license</li>
+              <li>Custom integration for Next.js, Node, Python, Rails, Laravel, or Go</li>
+              <li>End-to-end signed webhook replay tests proving 100% parity</li>
+              <li>Delivered as a ready-to-merge PR within <strong>2 hours</strong></li>
+            </ul>
+          </div>
+          <div>
+            <a href="#configure-stripe-or-polar-link-149" class="btn btn-secondary" style="width: 100%; border-color: var(--purple);" id="dfy-cta">Book 2-Hour Migration PR — $149</a>
+            <div style="font-size: 0.76rem; color: var(--text-muted); text-align: center; margin-top: 0.55rem;" id="dfy-note">
+              Full catalog + webhook + test suite PR opened on your repo within 2 hours
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Technical Migration Guide -->
+    <section id="guide">
+      <div class="section-header">
+        <h2>The No-BS Engineering Guide: Leaving Lemon Squeezy Before March 31, 2027</h2>
+        <p>Verified architectural differences between Lemon Squeezy, Polar.sh, and Stripe Managed Payments.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature / Requirement</th>
+              <th>Lemon Squeezy (Shutting Down Mar 31, 2027)</th>
+              <th>Polar.sh (Merchant of Record)</th>
+              <th>Stripe Managed Payments (MoR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Global VAT / GST / Sales Tax (MoR)</strong></td>
+              <td>Included (5% + $0.50)</td>
+              <td class="text-green"><strong>Included (5% + $0.50)</strong></td>
+              <td>Included (Managed Payments fee)</td>
+            </tr>
+            <tr>
+              <td><strong>Software License Keys &amp; Activations</strong></td>
+              <td><code>/v1/licenses/validate</code> + <code>license_key_created</code></td>
+              <td class="text-green"><strong>Native Benefits</strong> (<code>/v1/customer-portal/license-keys/validate</code>)</td>
+              <td class="text-red"><strong>NONE — Hard Blocker</strong> (Requires 3rd-party licensing DB)</td>
+            </tr>
+            <tr>
+              <td><strong>Digital File Downloads &amp; Storefront</strong></td>
+              <td>Built-in</td>
+              <td class="text-green"><strong>Built-in Downloadable Benefits</strong></td>
+              <td class="text-red"><strong>Missing</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Webhook Signature Scheme</strong></td>
+              <td><code>X-Signature</code> (raw hex HMAC-SHA256)</td>
+              <td>Standard Webhooks (<code>webhook-signature: v1,&lt;base64&gt;</code>)</td>
+              <td><code>Stripe-Signature: t=&lt;ts&gt;,v1=&lt;hex&gt;</code></td>
+            </tr>
+            <tr>
+              <td><strong>Custom Checkout Metadata</strong></td>
+              <td><code>payload.meta.custom_data</code></td>
+              <td><code>event.data.metadata</code></td>
+              <td><code>session.metadata</code> / <code>subscription.metadata</code></td>
+            </tr>
+            <tr>
+              <td><strong>PayPal Subscription Portability</strong></td>
+              <td>Legacy PayPal billing agreements</td>
+              <td class="text-amber">Manual subscriber re-checkout required</td>
+              <td class="text-amber">Cannot auto-migrate (cards/Cash App only)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>1. The Infamous <code>subscription_migrated</code> <code>"expired"</code> Trap</h3>
+          <p>
+            When Lemon Squeezy transfers an active card subscriber to Stripe Managed Payments, it sends a final
+            <code>subscription_migrated</code> webhook where <code>data.attributes.status</code> is set to <code>"expired"</code>
+            (meaning billing ended on LS's side, <em>not</em> that the customer churned).
+          </p>
+          <p>
+            If your webhook switch statement checks <code>status === "expired"</code> or processes lifecycle updates without guarding
+            <code>meta.event_name === "subscription_migrated"</code>, <strong>you will immediately revoke paying customers' access</strong>.
+            Our Zero-Rewrite Bridge automatically intercepts this event and preserves active status while exposing <code>meta.migration</code>.
+          </p>
+        </article>
+
+        <article class="guide-card">
+          <h3>2. Why License-Key Products Should Choose Polar.sh</h3>
+          <p>
+            Desktop apps, CLI tools, WordPress/Raycast plugins, and self-hosted software relying on
+            <code>api.lemonsqueezy.com/v1/licenses/activate</code> and <code>/validate</code> hit a brick wall on Stripe Managed Payments,
+            which omitted software licensing and file hosting completely.
+          </p>
+          <p>
+            Polar.sh supports native License Key Benefits with configurable activation limits and unauthenticated customer validation endpoints,
+            and its <code>benefit_grant.created</code> webhook maps cleanly to <code>license_key_created</code> via <code>ls-migration-kit</code>.
+          </p>
+        </article>
+
+        <article class="guide-card">
+          <h3>3. Bridging Standard Webhooks &amp; Stripe HMACs Without Touching Prod DB Code</h3>
+          <p>
+            Rewriting billing handlers is high-risk because subtle bugs in <code>meta.custom_data.user_id</code> or
+            <code>first_order_item.variant_id</code> cause silent provisioning failures or double charges.
+          </p>
+          <p>
+            Instead of rewriting tested database transactions, run <code>ls-migrate --target polar --out variant-map.json</code> once,
+            then wrap your existing handler with <code>wrapLegacyNextRoute</code> (or our Cloudflare Worker / FastAPI / Express adapter).
+            Incoming Polar or Stripe events are verified, translated to JSON:API, and re-signed with <code>X-Signature</code>.
+          </p>
+        </article>
+
+        <article class="guide-card">
+          <h3>4. Handling Non-Portable PayPal Subscribers Before March 31</h3>
+          <p>
+            Neither Stripe's automated migrator nor Polar can import legacy PayPal recurring billing tokens from Lemon Squeezy.
+            Before March 15, 2027, segment active subscriptions where payment method is PayPal, generate single-click pre-filled
+            checkout links carrying <code>metadata[user_id]</code> and a 1-month loyalty discount code, and let the bridge reconcile renewals seamlessly.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Built for indie SaaS founders &amp; digital creators navigating the March 31, 2027 Lemon Squeezy shutdown.
+        100% offline audit CLI (<a href="#analyzer"><code>npx ls-sunset-audit</code></a>) • Questions or urgent migration? <a href="mailto:migrations@ls-sunset.dev" id="support-email-link">migrations@ls-sunset.dev</a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

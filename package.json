@@ -1,0 +1,45 @@
+{
+  "name": "ls-sunset-audit",
+  "version": "1.0.0",
+  "description": "Offline codebase scanner for the March 31, 2027 Lemon Squeezy shutdown. Audits SDK calls, REST routes, X-Signature webhooks, license keys, and Polar.sh vs Stripe Managed Payments breaking gaps.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://antigravity-comp.github.io/ls-sunset-audit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Antigravity-Comp/ls-sunset-audit.git"
+  },
+  "bin": {
+    "ls-sunset-audit": "./bin/ls-sunset-audit.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./links.json": "./src/links.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "lemonsqueezy",
+    "lemon-squeezy",
+    "migration",
+    "polar",
+    "polar-sh",
+    "stripe",
+    "stripe-managed-payments",
+    "webhooks",
+    "license-keys",
+    "audit",
+    "cli"
+  ]
+}
