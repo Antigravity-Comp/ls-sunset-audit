@@ -9,15 +9,16 @@
     "checkoutUrl": "https://migrate.d2cnext.com/#kit",
     "tagline": "Drop-in Polar.sh & Stripe -> Lemon Squeezy X-Signature webhook translation bridge (Next.js, Express, Hono/Workers, FastAPI) + automated catalog & license-key migrator CLI."
   },
-  "doneForYou": {
-    "name": "2-Hour Done-For-You Migration PR Service",
-    "priceUsd": 149,
-    "priceDisplay": "$149 flat",
-    "url": "https://migrate.d2cnext.com/#dfy",
-    "checkoutUrl": "https://migrate.d2cnext.com/#dfy",
-    "tagline": "Don't want to touch billing code? We deliver a tested, zero-downtime Polar.sh or Stripe migration PR to your repository within 2 hours."
+  "teamSuite": {
+    "name": "Team & Multi-Store Automated Suite",
+    "priceUsd": 99,
+    "priceDisplay": "$99 one-time",
+    "url": "https://migrate.d2cnext.com/#team-suite",
+    "checkoutUrl": "https://migrate.d2cnext.com/#team-suite",
+    "tagline": "Multi-store batch catalog/license migrator CLI, CI/CD webhook parity regression harness, Slack/Discord webhook alert forwarder, and team seat license."
   },
   "webAnalyzerUrl": "https://migrate.d2cnext.com/#analyzer",
   "guideUrl": "https://migrate.d2cnext.com/#guide",
-  "githubRepoUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit"
+  "githubRepoUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit",
+  "supportUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues"
 }

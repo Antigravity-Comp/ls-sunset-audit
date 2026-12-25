@@ -3,7 +3,7 @@
   "sunsetDeadline": "2027-03-31T23:59:59Z",
   "npmAuditCommand": "npx github:Antigravity-Comp/ls-sunset-audit ./your-repo --markdown LS_MIGRATION_REPORT.md",
   "githubRepoUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit",
-  "supportEmail": "migrations@ls-sunset.dev",
+  "supportUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues",
   "products": {
     "kit": {
       "id": "ls-migration-kit-v1",
@@ -11,19 +11,19 @@
       "priceUsd": 29,
       "billingLabel": "one-time",
       "badge": "MOST POPULAR FOR DEVS",
-      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Order%3A+Zero-Rewrite+Migration+Kit+%28%2429%29&body=Hi%21+Please+send+the+instant+Stripe%2FPolar+checkout+link+for+ls-migration-kit-v1.0.0+%28%2429%29.",
-      "ctaText": "Get Instant Access — $29",
+      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Purchase%3A+Zero-Rewrite+Migration+Kit+%28%2429%29&body=Hi%21+Please+share+the+instant+Polar.sh+checkout+link+for+ls-migration-kit-v1.0.0+%28%2429%29.",
+      "ctaText": "Download Kit — $29",
       "deliveryNote": "Instant .zip download (v1.0.0) + lifetime updates through March 2027 sunset"
     },
-    "dfy": {
-      "id": "ls-dfy-2h-pr",
-      "name": "2-Hour Done-For-You Migration PR",
-      "priceUsd": 149,
-      "billingLabel": "flat fee",
-      "badge": "ZERO BILLING CODE HEADACHES",
-      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Book%3A+2-Hour+Done-For-You+Migration+PR+%28%24149%29&body=Stack+%28Next.js%2FExpress%2FFastAPI%2Fother%29%3A+%0ATarget+%28Polar.sh+or+Stripe%29%3A+%0ABest+email+for+invoice+%26+PR+handoff%3A+",
-      "ctaText": "Book 2-Hour Migration PR — $149",
-      "deliveryNote": "Full catalog + webhook + test suite PR opened on your repo within 2 hours"
+    "teamSuite": {
+      "id": "ls-team-multistore-suite-v1",
+      "name": "Team & Multi-Store Automated Suite",
+      "priceUsd": 99,
+      "billingLabel": "one-time",
+      "badge": "MULTI-STORE & CI/CD",
+      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Purchase%3A+Team+%26+Multi-Store+Automated+Suite+%28%2499%29&body=Hi%21+Please+share+the+instant+Polar.sh+checkout+link+for+the+Team+%26+Multi-Store+Automated+Suite+%28%2499%29.",
+      "ctaText": "Download Team Suite — $99",
+      "deliveryNote": "Instant digital software download + multi-store CLI + CI/CD harness + team seat license"
     }
   }
 }

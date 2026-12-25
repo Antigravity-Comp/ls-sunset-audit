@@ -38,10 +38,11 @@ Prefer testing a single webhook route in your browser? Try the **[100% Client-Si
 
 ---
 
-## Skip the Billing Rewrite
+## Skip the Billing Rewrite (100% Automated Digital Tooling)
 
 - **[Zero-Rewrite Lemon Squeezy Migration Kit ($29 one-time)](https://migrate.d2cnext.com/#kit)** — Drop-in Polar.sh & Stripe -> Lemon Squeezy `X-Signature` webhook compatibility bridge (Next.js App Router, Express, Hono/Cloudflare Workers, Python FastAPI) + automated catalog & active license-key migrator CLI (`variant-map.json`).
-- **[2-Hour Done-For-You Migration PR Service ($149 flat)](https://migrate.d2cnext.com/#dfy)** — Don't want to touch production billing code? Get a tested Polar.sh or Stripe cutover PR opened on your repository within 2 hours.
+- **[Team & Multi-Store Automated Suite ($99 one-time)](https://migrate.d2cnext.com/#team-suite)** — Multi-store batch catalog/license migrator CLI, CI/CD webhook parity regression harness (GitHub Actions), Slack/Discord cutover alert forwarder, and 10-seat team license.
+- **Support & Issue Tracker:** [GitHub Issues](https://github.com/Antigravity-Comp/ls-sunset-audit/issues)
 
 ---
 

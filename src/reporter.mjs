@@ -110,9 +110,9 @@ export function formatTerminalReport(report, options = {}) {
   out.push(`    ${links.kit.tagline}`);
   out.push(`    -> Get the Kit: ${c.cyan(links.kit.url)}`);
   out.push('');
-  out.push(`  ${c.magenta('★ Option B — Zero Engineering Effort:')} ${c.bold(`${links.doneForYou.name} (${links.doneForYou.priceDisplay})`)}`);
-  out.push(`    ${links.doneForYou.tagline}`);
-  out.push(`    -> Book 2h Migration PR: ${c.cyan(links.doneForYou.url)}`);
+  out.push(`  ${c.magenta('★ Option B — Multi-Store & CI/CD Automation:')} ${c.bold(`${links.teamSuite.name} (${links.teamSuite.priceDisplay})`)}`);
+  out.push(`    ${links.teamSuite.tagline}`);
+  out.push(`    -> Get Team Suite: ${c.cyan(links.teamSuite.url)}`);
   out.push('========================================================================');
   out.push('');
 
@@ -206,7 +206,7 @@ export function formatMarkdownReport(report, options = {}) {
   lines.push('## 5. Fast-Track Migration Options');
   lines.push('');
   lines.push(`1. **[${links.kit.name} (${links.kit.priceDisplay})](${links.kit.url})** — ${links.kit.tagline}`);
-  lines.push(`2. **[${links.doneForYou.name} (${links.doneForYou.priceDisplay})](${links.doneForYou.url})** — ${links.doneForYou.tagline}`);
+  lines.push(`2. **[${links.teamSuite.name} (${links.teamSuite.priceDisplay})](${links.teamSuite.url})** — ${links.teamSuite.tagline}`);
   lines.push(`3. **[Interactive Webhook Compatibility Checker & Technical Guide](${links.webAnalyzerUrl})**`);
   lines.push('');
 

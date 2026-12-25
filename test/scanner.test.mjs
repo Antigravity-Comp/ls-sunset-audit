@@ -157,9 +157,10 @@ $sig = $_SERVER['HTTP_X_SIGNATURE'] ?? '';
     }
 
     assert.ok(term.includes('$29'));
-    assert.ok(term.includes('$149'));
+    assert.ok(term.includes('$99'));
     assert.ok(md.includes('Stripe Managed Payments Lacks Native License Keys'));
     assert.ok(md.includes('Zero-Rewrite Lemon Squeezy Migration Kit'));
+    assert.ok(md.includes('Team & Multi-Store Automated Suite'));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

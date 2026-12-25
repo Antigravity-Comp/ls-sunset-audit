@@ -244,11 +244,10 @@ async def ls_webhook(request: Request):
         if (ghEl) ghEl.href = cfg.githubRepoUrl;
       }
 
-      if (cfg.supportEmail) {
-        const emailEl = document.getElementById('support-email-link');
-        if (emailEl) {
-          emailEl.href = `mailto:${cfg.supportEmail}`;
-          emailEl.textContent = cfg.supportEmail;
+      if (cfg.supportUrl) {
+        const supportEl = document.getElementById('support-link');
+        if (supportEl) {
+          supportEl.href = cfg.supportUrl;
         }
       }
 
@@ -263,15 +262,15 @@ async def ls_webhook(request: Request):
         if (kit.deliveryNote) document.getElementById('kit-note').textContent = kit.deliveryNote;
       }
 
-      const dfy = cfg.products && cfg.products.dfy;
-      if (dfy) {
-        if (dfy.badge) document.getElementById('dfy-badge').textContent = dfy.badge;
-        if (dfy.name) document.getElementById('dfy-name').textContent = dfy.name;
-        if (dfy.priceUsd !== undefined) document.getElementById('dfy-price').textContent = String(dfy.priceUsd);
-        if (dfy.billingLabel) document.getElementById('dfy-billing').textContent = dfy.billingLabel;
-        if (dfy.ctaText) document.getElementById('dfy-cta').textContent = dfy.ctaText;
-        if (dfy.checkoutUrl) document.getElementById('dfy-cta').href = dfy.checkoutUrl;
-        if (dfy.deliveryNote) document.getElementById('dfy-note').textContent = dfy.deliveryNote;
+      const team = cfg.products && cfg.products.teamSuite;
+      if (team) {
+        if (team.badge) document.getElementById('team-badge').textContent = team.badge;
+        if (team.name) document.getElementById('team-name').textContent = team.name;
+        if (team.priceUsd !== undefined) document.getElementById('team-price').textContent = String(team.priceUsd);
+        if (team.billingLabel) document.getElementById('team-billing').textContent = team.billingLabel;
+        if (team.ctaText) document.getElementById('team-cta').textContent = team.ctaText;
+        if (team.checkoutUrl) document.getElementById('team-cta').href = team.checkoutUrl;
+        if (team.deliveryNote) document.getElementById('team-note').textContent = team.deliveryNote;
       }
     } catch {
       // Fallback to static HTML defaults when opened via file://
