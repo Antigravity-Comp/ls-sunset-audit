@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sunsetDeadline": "2027-03-31T23:59:59Z",
   "npmAuditCommand": "npx github:Antigravity-Comp/ls-sunset-audit ./your-repo --markdown LS_MIGRATION_REPORT.md",
   "githubRepoUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit",
@@ -11,7 +11,7 @@
       "priceUsd": 29,
       "billingLabel": "one-time",
       "badge": "MOST POPULAR FOR DEVS",
-      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Purchase%3A+Zero-Rewrite+Migration+Kit+%28%2429%29&body=Hi%21+Please+share+the+instant+Polar.sh+checkout+link+for+ls-migration-kit-v1.0.0+%28%2429%29.",
+      "checkoutUrl": "https://polar.sh/checkout/polar_c_zr3kCRQnUCuEw9KdQfUpS3lMW7F0SekvpKaay0zFPsv",
       "ctaText": "Download Kit — $29",
       "deliveryNote": "Instant .zip download (v1.0.0) + lifetime updates through March 2027 sunset"
     },
@@ -21,7 +21,7 @@
       "priceUsd": 99,
       "billingLabel": "one-time",
       "badge": "MULTI-STORE & CI/CD",
-      "checkoutUrl": "https://github.com/Antigravity-Comp/ls-sunset-audit/issues/new?title=Purchase%3A+Team+%26+Multi-Store+Automated+Suite+%28%2499%29&body=Hi%21+Please+share+the+instant+Polar.sh+checkout+link+for+the+Team+%26+Multi-Store+Automated+Suite+%28%2499%29.",
+      "checkoutUrl": "https://polar.sh/checkout/polar_c_eWaJ81FULcdwBSpNsRTSBS5XP75FXaXj63TXk3QSy6w",
       "ctaText": "Download Team Suite — $99",
       "deliveryNote": "Instant digital software download + multi-store CLI + CI/CD harness + team seat license"
     }

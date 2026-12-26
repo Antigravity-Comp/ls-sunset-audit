@@ -282,6 +282,19 @@ async def ls_webhook(request: Request):
     updateCountdown('2027-03-31T23:59:59Z');
     hydrateCheckoutConfig();
 
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('checkout') === 'success') {
+        const banner = document.querySelector('.sunset-banner');
+        if (banner) {
+          banner.style.background = 'linear-gradient(90deg, #065f46, #047857, #065f46)';
+          banner.innerHTML = '<strong>PURCHASE CONFIRMED — THANK YOU!</strong> Your <code>ls-migration-kit-v1.0.0.zip</code> download and License Key are ready in your Polar.sh receipt email &amp; Customer Portal.';
+        }
+      }
+    } catch {
+      // ignore URL parse issues
+    }
+
     const codeInput = document.getElementById('code-input');
     codeInput.value = PRESETS.nextjs;
     renderAnalysis();
